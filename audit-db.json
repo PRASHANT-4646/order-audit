@@ -1,0 +1,18 @@
+{
+  "audit-logs": [
+    {
+      "_id": "1",
+      "action": "Order Created",
+      "user": "Admin",
+      "timestamp": "2025-09-04T10:00:00Z",
+      "details": "Order #123 created with 2 items"
+    },
+    {
+      "_id": "2",
+      "action": "Order Deleted",
+      "user": "Admin",
+      "timestamp": "2025-09-04T11:00:00Z",
+      "details": "Order #124 deleted"
+    }
+  ]
+}

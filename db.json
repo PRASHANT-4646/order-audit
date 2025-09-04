@@ -1,0 +1,43 @@
+{
+  "orders": [
+    {
+      "id": "1",
+      "productName": "Laptop",
+      "quantity": 2,
+      "status": "placed",
+      "createdAt": "2025-09-04T10:00:00Z"
+    },
+    {
+      "id": "2",
+      "productName": "Headphones",
+      "quantity": 1,
+      "status": "fulfilled",
+      "createdAt": "2025-09-04T11:00:00Z"
+    },
+    {
+      "id": "5390",
+      "productName": "oppo",
+      "quantity": 1
+    },
+    {
+      "id": "ab4e",
+      "productName": "vivo",
+      "quantity": 1
+    },
+    {
+      "id": "da1a",
+      "productName": "bas",
+      "quantity": 1
+    },
+    {
+      "id": "0595",
+      "productName": "botale",
+      "quantity": 1
+    },
+    {
+      "id": "8bf7",
+      "productName": "kjjn",
+      "quantity": 1
+    }
+  ]
+}
